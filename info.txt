@@ -1,0 +1,5 @@
+URL Shortener
+	- Using Node.js, express.js and mongoDB. 
+	- Using ejs for view engine that is the file that we are going to render.
+	- Using bootstrap for css 
+	- shortid library - creates a short unique indentifier
